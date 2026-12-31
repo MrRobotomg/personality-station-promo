@@ -117,6 +117,72 @@ h2{font-size:clamp(28px,3.6vw,42px);line-height:1.25;letter-spacing:-.025em;font
 
 footer{padding:40px 0 52px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.eb-short{display:none}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+@media(max-width:760px){
+  .nav{height:62px}
+  .brand{font-size:15px}
+  .logo{width:27px;height:27px;border-radius:9px}
+  .nav .btn{padding:10px 18px;font-size:13px}
+}
+@media(max-width:680px){
+  .wrap{padding:0 20px}
+  .hero{padding:42px 0 54px}
+  .hero::before{width:480px;height:480px;top:-210px;right:-220px}
+  .hero::after{width:280px;height:280px;bottom:-150px;left:-130px}
+  .hero-inner{gap:34px}
+  .eyebrow{font-size:11px;letter-spacing:.1em;margin-bottom:16px}
+  .eyebrow::before{width:20px}
+  .eb-full{display:none}
+  .eb-short{display:inline}
+  h1{font-size:clamp(28px,8.4vw,40px)}
+  .lead{margin-top:16px;font-size:15px;line-height:1.72}
+  .hero-actions{margin-top:24px;gap:10px}
+  .hero-actions .btn{flex:1 1 0;padding:12px 14px;font-size:13.5px}
+  .hero-note{margin-top:14px;font-size:12.5px}
+  .phone{width:214px;padding:7px;border-radius:34px}
+  .phone-screen{border-radius:27px}
+  .phone-stage::before{width:250px;height:250px;top:12%;right:5%}
+  .strip-item{padding:16px 0;gap:10px;flex-wrap:wrap;align-items:center}
+  .strip-item strong{font-size:26px}
+  .strip-item span{font-size:13px}
+  section{padding:56px 0}
+  .kicker{font-size:11px;letter-spacing:.1em;margin-bottom:10px}
+  h2{font-size:25px}
+  .section-desc{margin-top:12px;font-size:14.5px}
+  .scenes{margin-top:26px;gap:12px}
+  .scene{padding:22px 20px;border-radius:20px}
+  .scene h3{margin-top:8px;font-size:17px}
+  .scene p{margin-top:8px;font-size:13.5px}
+  .scene small{margin-top:14px}
+  .test-grid{margin-top:26px;gap:14px}
+  .test{padding:22px 20px;border-radius:20px}
+  .test h3{font-size:20px}
+  .test p{font-size:13.5px}
+  .test-more{margin-top:20px;font-size:13px}
+  .showcase{gap:32px}
+  .showcase-phones{gap:12px}
+  .phone-mini{width:46%}
+  .showcase-phones::before{width:250px;height:250px}
+  .showcase-points{margin-top:24px;gap:14px}
+  .showcase-points li{gap:12px;font-size:14.5px}
+  .showcase-points li::before{width:20px;height:20px;border-width:4px;margin-top:3px}
+  .showcase-points span{font-size:12.5px}
+  .disclaimer{margin-top:16px}
+  .entry{padding:28px 20px;border-radius:26px;gap:24px}
+  .entry h2{font-size:25px}
+  .entry p{margin-top:12px;font-size:14px}
+  .steps{margin-top:20px;gap:12px}
+  .steps li{align-items:flex-start;gap:12px;font-size:14px}
+  .steps b{width:24px;height:24px;font-size:11.5px;margin-top:2px}
+  .qr-box{padding:14px 14px 12px;border-radius:22px;max-width:280px;margin:0 auto}
+  .qr-box img{border-radius:10px}
+  .qr-box small{margin-top:10px;font-size:11.5px}
+  footer{padding:28px 0 36px;font-size:12px}
+  .foot{flex-direction:column;gap:6px}
+}
 </style>
 </head>
 <body>
@@ -138,7 +204,7 @@ footer{padding:40px 0 52px;border-top:1px solid var(--line);color:var(--muted);f
   <div class="hero">
     <div class="wrap hero-inner">
       <div>
-        <div class="eyebrow">WECHAT MINI PROGRAM · 微信里的小测试</div>
+        <div class="eyebrow"><span class="eb-full">WECHAT MINI PROGRAM · 微信里的小测试</span><span class="eb-short">微信里的小测试</span></div>
         <h1>花五分钟，<br>看懂自己的<em>社交电量</em></h1>
         <p class="lead">「性格检测站」里有九套自测工具。从 MBTI 16型人格开始，28 题、约 5 分钟，看看自己怎么恢复精力、怎么做决定，结果存在本地，想回看随时能翻出来。</p>
         <div class="hero-actions">
@@ -230,9 +296,9 @@ footer{padding:40px 0 52px;border-top:1px solid var(--line);color:var(--muted);f
         <div class="kicker">03 / 界面一览</div>
         <h2>打开就能做，结果也留得住</h2>
         <ul class="showcase-points">
-          <li>首页九套工具一眼看全，推荐的那套标在前面<span>不用在菜单里翻找</span></li>
-          <li>题目一页一题，28 题掐表大约五分钟<span>碎片时间也做得完</span></li>
-          <li>结果页给出维度说明，本地存着随时回看<span>过一阵再打开还在</span></li>
+          <li><div>首页九套工具一眼看全，推荐的那套标在前面<span>不用在菜单里翻找</span></div></li>
+          <li><div>题目一页一题，28 题掐表大约五分钟<span>碎片时间也做得完</span></div></li>
+          <li><div>结果页给出维度说明，本地存着随时回看<span>过一阵再打开还在</span></div></li>
         </ul>
         <p class="disclaimer">图中结果为示例，以你的实际测评为准。</p>
       </div>
@@ -247,13 +313,16 @@ footer{padding:40px 0 52px;border-top:1px solid var(--line);color:var(--muted);f
           <h2>微信里搜「性格检测站」</h2>
           <p>不用下载 App，不用注册。打开小程序，点首页标注推荐的 MBTI 16型人格，五分钟就能拿到一份结果。</p>
           <ol class="steps">
-            <li><b>1</b><span>打开微信「扫一扫」，长按识别右侧小程序码</span></li>
+            <li><b>1</b><span>打开微信「扫一扫」，长按识别小程序码</span></li>
             <li><b>2</b><span>或者在微信搜一搜里输入「性格检测站」</span></li>
             <li><b>3</b><span>点 MBTI 16型人格，28 题约 5 分钟，结果本地存着</span></li>
           </ol>
         </div>
         <div class="qr-box">
-          <img src="assets/official/official-scan-standard.png" alt="性格检测站小程序码">
+          <picture>
+            <source media="(max-width:680px)" srcset="assets/official/qr-code-square.png">
+            <img src="assets/official/official-scan-standard.png" alt="性格检测站小程序码">
+          </picture>
           <small>长按识别小程序码，或微信搜「性格检测站」</small>
         </div>
       </div>
